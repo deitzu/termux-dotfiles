@@ -2,11 +2,7 @@
 
 my Termux setup, built around zsh, tmux, and neovim. the repo contains the shell config, editor settings, terminal appearance, and a few scripts I use from the command line.
 
-## preview
-
-![main terminal](Screenshot_2026-04-25-20-50-34-473-edit_com.termux.jpg)
-![file manager](Screenshot_2026-04-25-13-18-07-766-edit_com.termux.jpg)
-![tmux and music status](Screenshot_2026-05-01-00-20-43-504-edit_com.termux.jpg)
+![termux](screenshot.jpg)
 
 ## what's included
 
