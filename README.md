@@ -94,7 +94,7 @@ some aliases are only defined when their corresponding command is installed.
 - ffprobe (from ffmpeg) is used to read a track title from local files.
 - yt-dlp is needed for YouTube URLs and search. it is not installed by `install.sh`.
 
-PulseAudio is started when available, and the mpv profile is configured to use it. the player stores its state under `~/.cache`:
+the player stores its state under `~/.cache`:
 
 | path | purpose |
 |---|---|
