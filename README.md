@@ -77,7 +77,7 @@ some aliases are only defined when their corresponding command is installed.
 | `matrix` | runs cmatrix. |
 | `weather` | gets a short forecast from wttr.in using curl. |
 | `findf` | runs fzf. |
-| `fdown` | opens fzf with a file preview. |
+| `fdown` | runs fzf with a file preview for paths piped into it. |
 | `setname <name>` | changes the displayed username. |
 | `zrc` | reloads `~/.zshrc`. |
 | `ezrc` | opens `~/.zshrc` in nano. |
@@ -89,12 +89,12 @@ some aliases are only defined when their corresponding command is installed.
 `bin/music.py` is a small command-line player that controls mpv through its IPC socket. it uses Python's standard library; playback and search are handled by external commands.
 
 - mpv handles playback.
-- PulseAudio is started when available; mpv can fall back to the default audio output.
+- PulseAudio is started when available; the mpv profile is configured to use PulseAudio.
 - socat is used for mpv IPC commands and playback status.
 - ffprobe (from ffmpeg) is used to read a track title from local files.
 - yt-dlp is needed for YouTube URLs and search. it is not installed by `install.sh`.
 
-the player stores its state under `~/.cache`:
+PulseAudio is started when available, and the mpv profile is configured to use it. the player stores its state under `~/.cache`:
 
 | path | purpose |
 |---|---|
